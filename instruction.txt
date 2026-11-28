@@ -1,0 +1,19 @@
+-- ==============================================================================================
+-- # pour des création sans utliser le github présent, fait :
+-- ==============================================================================================
+ 
+> mkdir kaynor-data-cookbook && cd kaynor-data-cookbook
+> git init
+> mkdir -p sql/postgres grafana keycloak
+
+-- ==============================================================================================
+-- # crée tes fichiers, puis :
+-- ==============================================================================================
+
+> git add .
+> git commit -m "Ajout requête compte lecture seule PostgreSQL"
+> git branch -M main
+> git remote add origin https://github.com/Kaynor-Data/kaynor-data-cookbook.git
+> git push -u origin main
+
+
